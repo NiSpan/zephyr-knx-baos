@@ -1,0 +1,5 @@
+# Copyright (c) 2026 Nikolaos Spanidis
+# SPDX-License-Identifier: Apache-2.0
+
+# Module root Kconfig. Zephyr includes this because zephyr/module.yml
+# points "kconfig" here. Driver options get sourced below as they are written.

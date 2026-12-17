@@ -1,0 +1,5 @@
+# Build output (west build -d build, build-esp32c6, ...)
+build*/
+
+# clangd index cache
+.cache/

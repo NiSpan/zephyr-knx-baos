@@ -1,0 +1,7 @@
+# Copyright (c) 2026 Nikolaos Spanidis
+# SPDX-License-Identifier: Apache-2.0
+
+name: knx-baos
+build:
+  cmake: .
+  kconfig: Kconfig

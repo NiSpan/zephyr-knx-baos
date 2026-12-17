@@ -1,0 +1,25 @@
+# Copyright (c) 2026 Nikolaos Spanidis
+# SPDX-License-Identifier: Apache-2.0
+
+# Lets others set up a matching workspace with:
+#   west init -m git@github.com:NiSpan/zephyr-knx-baos --mr main my-workspace
+#   cd my-workspace && west update
+# Not used by builds inside an existing workspace.
+manifest:
+  remotes:
+    - name: zephyrproject-rtos
+      url-base: https://github.com/zephyrproject-rtos
+
+  projects:
+    - name: zephyr
+      remote: zephyrproject-rtos
+      revision: v4.5.0
+      import:
+        name-allowlist:
+          - cmsis
+          - cmsis_6
+          - hal_espressif
+          - hal_stm32
+
+  self:
+    path: zephyr-knx-baos
