@@ -159,7 +159,27 @@ is then 15.15.255.
 
 (Guide §8.8)
 
-## 8. Open points
+## 8. Status LEDs
 
-- What exactly do the three status LEDs (power, KNX, host connection) show,
-  and when? Write down what we see during the first tests.
+The kBerry has three status LEDs, labelled Power, KNX and Host. What we
+saw with the module on the bus:
+
+| LED   | Colour        | Behaviour                                                     |
+|-------|---------------|---------------------------------------------------------------|
+| Power | green         | always on while the KNX bus is connected                      |
+| KNX   | orange/yellow | flashes when a telegram passes on the bus                     |
+| Host  |               | off most of the time, lights up briefly when the programming button is pressed |
+
+The Host LED shows traffic on the UART. Pressing the programming button
+changes the programming mode, and the module reports that to the host with
+a ServerItem.Ind (server item 15). That frame is what makes the LED flash.
+So during our tests it should flash with every frame the module sends us.
+*(Confirm once the probe app runs.)*
+
+So if Power is off, the bus isn't powered or connected. If Host never
+flashes during our tests, the UART side has a problem (wiring, 3.3 V, or
+the module not sending).
+
+## 9. Open points
+
+- Confirm what the Host LED shows once UART traffic is running.
