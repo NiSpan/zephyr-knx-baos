@@ -49,6 +49,21 @@ One page: power, connector, pin assignment, environment.
   Raspberry Pi*, dated 2025-01-23
 - Link: <https://weinzierl.de/images/download/development/838/weinzierl-838-knx-baos-module-kberry-5208-datasheet-en.pdf>
 
+## ESP32-C6-DevKitC-1 user guide
+
+Published by Espressif. Board layout, USB ports and the header pin tables
+we use for wiring.
+
+- Title: *ESP32-C6-DevKitC-1 v1.2*, esp-dev-kits documentation (online)
+- Link: <https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html#hardware-reference>
+- This page is for board v1.2. Board v1.1 has its own page on the same
+  site, linked from this one. The pins we use (J1 pins 1, 3, 4, 15 and
+  J3 pins 2, 3) are the same on both.
+
+| Section                          | Content              | Used in       |
+|----------------------------------|----------------------|---------------|
+| Hardware Reference, Header Block | J1 and J3 pin tables | `hardware.md` |
+
 ## The world of BAOS
 
 General overview of the BAOS family (modules, USB, IP, kTux). No byte-level
